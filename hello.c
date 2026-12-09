@@ -2,8 +2,8 @@
 
 int main()
 {
-    printf("Hello from C!\n");
-    printf("My GCC compiler is working!\n");
+    printf("Hello, Anisha!\n");
+    printf("My C programming environment is ready!\n");
 
     return 0;
 }
